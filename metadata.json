@@ -1,0 +1,6 @@
+
+{
+  "name": "AI Image Studio",
+  "description": "Generate stunning images from text prompts using the power of Gemini. Choose from a variety of style presets to bring your creative vision to life.",
+  "requestFramePermissions": []
+}
